@@ -1,0 +1,29 @@
+
+# Environment variables - API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Node modules
+node_modules/
+
+# Build files
+dist/
+
+# Python testing cache
+.pytest_cache/
+
+# IDE and editor files
+.vscode/
+
+# Old backup files
+backend/main_backup.py
+backend/main_backup2.py

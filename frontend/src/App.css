@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.app h1 {
+  color: #2563eb;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.app > p {
+  color: #666;
+  margin-bottom: 35px;
+}
+
+.upload-box,
+.question-box,
+.answer-box {
+  width: 100%;
+  max-width: 600px;
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 18px;
+  color: #222;
+}
+
+input[type="file"],
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  margin-bottom: 15px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.answer-box p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.status-message {
+  max-width: 600px;
+  width: 100%;
+  margin-bottom: 20px;
+  color: #2563eb;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.answer-box p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
