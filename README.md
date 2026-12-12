@@ -148,3 +148,20 @@ The main objective of this project is to build a document-based AI assistant tha
 
 GitHub: https://github.com/ShubhamGupta369
 
+
+## 📸 Project Screenshots
+
+### Screenshot 1
+![Screenshot 1](Screenshot%202026-12-12%20163516.png)
+
+### Screenshot 2
+![Screenshot 2](Screenshot%202026-12-12%20163617.png)
+
+### Screenshot 3
+![Screenshot 3](Screenshot%202026-12-12%20163845.png)
+
+### Screenshot 4
+![Screenshot 4](Screenshot%202026-12-12%20163941.png)
+
+### Screenshot 5
+![Screenshot 5](Screenshot%202026-12-12%20165033.png)
